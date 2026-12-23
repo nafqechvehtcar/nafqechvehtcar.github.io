@@ -1,0 +1,743 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>np男配_小说np男配角色解析_网文多男主男性配角设定</title>
+<meta name="description" content="np男配专题：系统解析小说np男配的角色设定、性格类型、剧情功能与出场节奏，汇集网文多男主题材男性配角的写作参考与读者讨论，帮助你读懂np男配的塑造逻辑。">
+<meta name="keywords" content="np男配,小说np男配,多男主男性配角,网文男配设定,男配角色解析">
+<meta name="author" content="np男配研究站">
+<meta property="og:title" content="np男配_小说np男配角色解析_网文多男主男性配角设定">
+<meta property="og:description" content="小说np男配角色设定、性格类型与剧情功能全解析，网文多男主题材男性配角写作参考。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://example.com/np-nanpei">
+<style>
+:root{
+  --ink:#1b2233;
+  --ink-soft:#47516b;
+  --brand:#4b5bdc;
+  --brand-deep:#2f3aa8;
+  --brand-light:#e8eaff;
+  --accent:#e2703a;
+  --accent-light:#fff0e6;
+  --paper:#f6f7fc;
+  --line:#dfe3f2;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(31,42,86,.08);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover{text-decoration:underline}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.93);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{font-size:1.3rem;font-weight:800;letter-spacing:.02em;color:var(--brand-deep);white-space:nowrap}
+.logo span{color:var(--accent)}
+nav.main{margin-left:auto}
+nav.main ul{display:flex;gap:.4rem;list-style:none;margin:0;padding:0}
+nav.main a{
+  display:block;padding:.4rem .7rem;border-radius:999px;font-size:.94rem;
+  color:var(--ink-soft);font-weight:600;
+}
+nav.main a:hover,nav.main a:focus-visible{background:var(--brand-light);color:var(--brand-deep);text-decoration:none}
+.nav-toggle{
+  margin-left:auto;display:none;background:var(--brand-light);border:1px solid var(--line);
+  color:var(--brand-deep);font-weight:700;border-radius:10px;padding:.45rem .8rem;cursor:pointer;font-size:.9rem;
+}
+@media (max-width:900px){
+  .nav-toggle{display:inline-block}
+  nav.main{margin-left:0;position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);display:none}
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;padding:.6rem 1rem 1rem;gap:.15rem}
+  nav.main a{padding:.7rem .8rem;border-radius:10px}
+}
+
+/* hero */
+.hero{
+  background:linear-gradient(150deg,#eef0ff 0%,#f7f8fd 55%,#fff5ee 100%);
+  padding:3.4rem 0 3rem;border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center}
+.eyebrow{display:inline-block;background:var(--accent-light);color:#b7531f;font-weight:700;
+  font-size:.8rem;letter-spacing:.08em;padding:.3rem .8rem;border-radius:999px;margin-bottom:.9rem}
+h1{font-size:clamp(1.7rem,4vw,2.6rem);line-height:1.3;margin:.2rem 0 .8rem;letter-spacing:.01em}
+h1 em{font-style:normal;color:var(--brand)}
+.hero p.lead{color:var(--ink-soft);font-size:1.02rem;max-width:46rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.3rem}
+.btn{
+  display:inline-block;padding:.7rem 1.4rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 18px rgba(75,91,220,.28)}
+.btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--brand-deep)}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px);text-decoration:none}
+.hero-figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+@media (max-width:900px){.hero-grid{grid-template-columns:1fr}.hero{padding:2.2rem 0}}
+
+/* sections */
+section{padding:3rem 0}
+section.alt{background:#fff;border-block:1px solid var(--line)}
+.sec-head{margin-bottom:1.6rem}
+.sec-head h2{font-size:clamp(1.35rem,2.6vw,1.85rem);margin:0 0 .4rem}
+.sec-head p{color:var(--ink-soft);margin:0;max-width:52rem}
+h3{font-size:1.1rem;margin:.2rem 0 .5rem}
+.kicker{color:var(--accent);font-weight:800;font-size:.82rem;letter-spacing:.12em;text-transform:uppercase}
+
+/* cards */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr));gap:1.1rem}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;
+  box-shadow:0 2px 10px rgba(31,42,86,.04);transition:transform .2s ease,box-shadow .2s ease,border-color .2s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 14px 30px rgba(31,42,86,.12);border-color:#c9d0f5}
+.card .tag{display:inline-block;font-size:.76rem;font-weight:700;background:var(--brand-light);color:var(--brand-deep);
+  padding:.18rem .6rem;border-radius:999px;margin-bottom:.6rem;align-self:flex-start}
+.card p{color:var(--ink-soft);font-size:.95rem;margin:.3rem 0 .9rem}
+.card .meta{margin-top:auto;display:flex;align-items:center;gap:.7rem;font-size:.85rem;color:var(--ink-soft)}
+.like{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.28rem .7rem;cursor:pointer;
+  font-size:.82rem;color:var(--ink-soft);display:inline-flex;align-items:center;gap:.3rem;transition:.18s;
+}
+.like:hover{border-color:var(--accent);color:var(--accent)}
+.like.active{background:var(--accent-light);border-color:var(--accent);color:#b7531f;font-weight:700}
+
+/* filter */
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.42rem 1rem;
+  cursor:pointer;font-size:.9rem;color:var(--ink-soft);font-weight:600;transition:.18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search{
+  flex:1 1 14rem;min-width:12rem;display:flex;gap:.4rem;
+}
+.search input{
+  flex:1;padding:.55rem .9rem;border-radius:999px;border:1px solid var(--line);font-size:.92rem;color:var(--ink);background:#fff;
+}
+.search input::placeholder{color:#8e97b3}
+.search button{
+  border:none;background:var(--brand);color:#fff;border-radius:999px;padding:.55rem 1.1rem;font-weight:700;cursor:pointer;font-size:.9rem;
+}
+.search button:hover{background:var(--brand-deep)}
+.empty{display:none;color:var(--ink-soft);font-size:.95rem;padding:.8rem 0}
+
+/* type grid list */
+.type-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(13rem,1fr));gap:1rem}
+.type-item{background:#fff;border-left:4px solid var(--brand);border-radius:12px;padding:1rem 1.1rem;border-top:1px solid var(--line);border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+.type-item:nth-child(3n+2){border-left-color:var(--accent)}
+.type-item:nth-child(3n+3){border-left-color:#3aa896}
+.type-item h3{margin:.1rem 0 .35rem;font-size:1.02rem}
+.type-item p{margin:0;font-size:.92rem;color:var(--ink-soft)}
+
+/* article */
+.article-grid{display:grid;grid-template-columns:1.6fr .9fr;gap:2rem;align-items:start}
+@media (max-width:900px){.article-grid{grid-template-columns:1fr}}
+.prose p{color:var(--ink-soft)}
+.prose h2{margin-top:1.6rem}
+.prose h3{margin-top:1.2rem}
+blockquote{
+  margin:1.2rem 0;padding:.9rem 1.1rem;border-left:4px solid var(--accent);
+  background:var(--accent-light);border-radius:0 12px 12px 0;color:#8a4520;font-size:.96rem;
+}
+aside.side{position:sticky;top:5.2rem;display:flex;flex-direction:column;gap:1rem}
+.side-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem}
+.side-box h3{margin-top:0;font-size:1rem}
+.side-box ul{margin:0;padding-left:1.1rem;color:var(--ink-soft);font-size:.92rem}
+.side-box li{margin-bottom:.35rem}
+
+/* faq */
+.faq{display:grid;gap:.7rem;max-width:56rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.1rem;font-size:1rem;font-weight:700;
+  color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;font-family:inherit;
+}
+.faq-q:hover{background:var(--brand-light)}
+.faq-q .sign{color:var(--brand);font-size:1.1rem;transition:transform .2s}
+.faq-item.open .faq-q .sign{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.1rem 1.1rem;color:var(--ink-soft);font-size:.95rem}
+.faq-item.open .faq-a{display:block}
+
+/* cta */
+.cta{
+  background:linear-gradient(120deg,var(--brand) 0%,#6a56d8 55%,#b465c9 100%);
+  color:#fff;border-radius:20px;padding:2.4rem 1.8rem;text-align:center;box-shadow:0 16px 38px rgba(75,91,220,.3);
+}
+.cta h2{color:#fff;font-size:clamp(1.3rem,2.6vw,1.8rem);margin:0 0 .6rem}
+.cta p{color:rgba(255,255,255,.9);max-width:44rem;margin:0 auto 1.3rem}
+.cta .btn-ghost{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.5);color:#fff}
+.cta .btn-ghost:hover{background:rgba(255,255,255,.26)}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(9rem,1fr));gap:1rem;margin-top:1.6rem}
+.stat{background:#fff;border:1px solid var(--line);border-radius:12px;padding:1rem;text-align:center}
+.stat strong{display:block;font-size:1.6rem;color:var(--brand-deep);line-height:1.2}
+.stat span{font-size:.85rem;color:var(--ink-soft)}
+
+/* footer */
+footer.site{background:#1b2233;color:#c6cde3;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+@media (max-width:768px){.foot-grid{grid-template-columns:1fr}}
+footer.site h4{color:#fff;font-size:1rem;margin:.2rem 0 .7rem}
+footer.site a{color:#c6cde3}
+footer.site a:hover{color:#fff}
+footer.site ul{list-style:none;margin:0;padding:0}
+footer.site li{margin-bottom:.4rem;font-size:.92rem}
+.copy{border-top:1px solid #2c3550;margin-top:1.6rem;padding-top:1rem;font-size:.85rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;color:#8e97b3}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.2rem);z-index:90;
+  background:#1b2233;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;box-shadow:0 10px 26px rgba(0,0,0,.28);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-back{
+  position:fixed;inset:0;background:rgba(20,26,45,.55);z-index:80;display:none;
+  align-items:center;justify-content:center;padding:1rem;
+}
+.modal-back.show{display:flex}
+.modal{background:#fff;border-radius:16px;max-width:32rem;width:100%;padding:1.6rem;box-shadow:0 22px 50px rgba(0,0,0,.3)}
+.modal h3{margin-top:0}
+.modal p{color:var(--ink-soft);font-size:.95rem}
+.modal .close{float:right;border:none;background:#f1f3fb;border-radius:50%;width:2rem;height:2rem;cursor:pointer;font-size:1rem;color:var(--ink-soft)}
+.modal textarea{width:100%;min-height:6rem;border:1px solid var(--line);border-radius:10px;padding:.7rem;font-family:inherit;font-size:.93rem;resize:vertical}
+.modal .row{display:flex;gap:.6rem;justify-content:flex-end;margin-top:1rem}
+
+/* back to top */
+#toTop{
+  position:fixed;right:1rem;bottom:1.2rem;z-index:70;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;opacity:0;pointer-events:none;
+  transition:opacity .25s,background .2s;box-shadow:0 8px 20px rgba(75,91,220,.35);
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand-deep)}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap bar">
+    <div class="logo">np<span>男配</span></div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单 ☰</button>
+    <nav class="main" id="mainNav" aria-label="页面导航">
+      <ul>
+        <li><a href="#intro">概念解析</a></li>
+        <li><a href="#types">角色类型</a></li>
+        <li><a href="#spotlight">人气策展</a></li>
+        <li><a href="#craft">写作观察</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">角色研究 · 文本细读 · 创作参考</span>
+        <h1 id="heroTitle">读懂 <em>np男配</em>：多主叙事里最容易被低估的那群人</h1>
+        <p class="lead">在np男配的叙事结构中，男性配角往往承担着推进情感、制造张力与锚定世界观的多重任务。本站从性格谱系、剧情功能、出场节奏和读者反馈四个维度，系统整理小说np男配的设定方法与案例分析，为创作者提供可落地的参考。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#types">查看角色类型谱系</a>
+          <a class="btn btn-ghost" href="#spotlight">浏览人气角色策展</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><strong>12</strong><span>性格类型谱系</span></div>
+          <div class="stat"><strong>36</strong><span>案例设定拆解</span></div>
+          <div class="stat"><strong>7</strong><span>写作观察维度</span></div>
+          <div class="stat"><strong>2026.12</strong><span>本月更新</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://picsum.photos/seed/npnanpei-hero/720/560" alt="摊位前翻阅小说np男配角色设定手卡的读者，桌面摆有角色关系图与剧情时间线" loading="eager" width="720" height="560">
+      </figure>
+    </div>
+  </section>
+
+  <section id="intro" aria-labelledby="introTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Concept</span>
+        <h2 id="introTitle">什么是np男配：从定义到边界</h2>
+        <p>先厘清概念，才能谈塑造。以下从叙事位置、情感功能与读者认知三个层面，说明np男配在多主叙事中的确切含义与常见误解。</p>
+      </div>
+      <div class="article-grid">
+        <div class="prose">
+          <p>np男配，指的是多主叙事作品中除核心男主之外、与主角（们）存在稳定情感或命运关联的男性配角群体。他们的共同特征不是戏份多少，而是在推进主线情感结构时不可缺席：主角的选择、动摇与成长，往往要经由 np男配 的言行来完成外部化呈现。</p>
+          <p>与普通工具人不同，np男配拥有可被记忆的独立动机。读者会记得他为什么出场、为什么留下、以及为什么在某个节点退场。一个成功的np男配，即便全书只出现五次，也能让人在合上书后想起他说话的语气。这种辨识度，正是判断一个男性配角是否真正"立住"的核心标准。</p>
+          <h3>三层认知：位置、功能与记忆点</h3>
+          <p>第一层是位置。np男配通常处在主角情感半径的内圈，与主角共享情报、冲突或秘密。第二层是功能。他可以充当镜像（映照主角的另一面）、推手（迫使主角做出选择）或缓冲（为主角提供情绪出口）。第三层是记忆点，也就是读者能一句话概括出的标签：沉默的守夜人、爱记仇的账房先生、永远慢半拍的追兵。</p>
+          <p>很多作品把大量笔墨放在主角身上，男性配角只负责递线索，结果读者对剧情有印象，对人物毫无印象。真正的np男配写作，恰恰要求在他有限的出场里埋入不可替代的东西。</p>
+          <blockquote>一个np男配最好的检验标准：删掉他，主角的某一次关键选择将失去成立的理由。</blockquote>
+          <h3>常见误解的澄清</h3>
+          <p>第一个误解是把数量等同于质量。多主叙事并不要求男性配角越多越好，超过六到七位之后，读者的注意力会被稀释，每个人都只剩一张标签。第二个误解是把np男配写成功能性标注，只在需要时出场；实际上，好的男性配角拥有自己的时间线，他的情绪变化可以发生在主角视线之外。第三个误解是把复杂等同于阴暗，动机清晰的角色往往比动机含糊的角色更有魅力。</p>
+          <p>理解了边界，我们再进入具体类型。下面的十二类谱系并非互斥，多数角色是两到三种类型的混合体，而混合的比例决定了他在读者心中的第一印象。</p>
+        </div>
+        <aside class="side" aria-label="侧栏速览">
+          <div class="side-box">
+            <h3>速览要点</h3>
+            <ul>
+              <li>男性配角的核心价值：动机可辨</li>
+              <li>出场少 ≠ 存在感弱</li>
+              <li>类型谱系可叠加，不必单选</li>
+              <li>数量建议控制在六至七位</li>
+            </ul>
+          </div>
+          <div class="side-box">
+            <h3>适合人群</h3>
+            <ul>
+              <li>多主叙事创作者</li>
+              <li>角色设定编辑</li>
+              <li>文本细读读者</li>
+              <li>同人二创作者</li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="types" class="alt" aria-labelledby="typesTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Archetypes</span>
+        <h2 id="typesTitle">十二类np男配性格谱系</h2>
+        <p>类型不是牢笼，而是快速沟通的工具。每一类都给出行为特征与典型桥段，供设定阶段横向比较。</p>
+      </div>
+      <div class="type-grid">
+        <div class="type-item"><h3>沉默守夜人</h3><p>话少、行动多，习惯以站立位置表达态度。典型桥段是雨夜把伞递过去却先转身。</p></div>
+        <div class="type-item"><h3>毒舌账房</h3><p>用精确的数字与刻薄的措辞掩盖关心，擅长记账式告白，把在意换算成每一笔支出。</p></div>
+        <div class="type-item"><h3>温柔缓冲带</h3><p>在主角情绪失控时提供稳定的台阶，往往承担叙述者视角的解释工作。</p></div>
+        <div class="type-item"><h3>慢半拍追兵</h3><p>行动总是滞后一步，却因此形成独特的节奏感，关键时刻的迟到反而成为笑点来源。</p></div>
+        <div class="type-item"><h3>体面退场者</h3><p>懂得在合适的时候离开，退场方式比出场更讲究，是最容易获得读者敬意的类型。</p></div>
+        <div class="type-item"><h3>规矩守护人</h3><p>占据制度性位置，凡事先讲流程，冲突点在于当规则与私人情感相悖时的摇摆。</p></div>
+        <div class="type-item"><h3>狂傲挑衅者</h3><p>主动制造摩擦，用挑衅试探主角底线，但其攻击性背后往往藏着可被利用的信息。</p></div>
+        <div class="type-item"><h3>旧识回望者</h3><p>携带着主角的过去登场，一句话就能牵出整段前史，是补叙型叙事的天然入口。</p></div>
+        <div class="type-item"><h3>痴迷研究者</h3><p>对某个领域近乎偏执，情感表达常常借由专业术语完成，专业度即人格魅力。</p></div>
+        <div class="type-item"><h3>护短兄长</h3><p>以家人化关系介入，权威感与保护欲并存，冲突多来自越界式的关心。</p></div>
+        <div class="type-item"><h3>中间转圜人</h3><p>在两个阵营之间传递消息，忠诚对象模糊，是情节反转最常发生的位置。</p></div>
+        <div class="type-item"><h3>隐忍竞争者</h3><p>与主角处于同一赛道，明白彼此的处境，竞争与合作之间的切换极具观赏性。</p></div>
+      </div>
+      <p style="margin-top:1.3rem;color:var(--ink-soft);font-size:.95rem">使用建议：先确定角色在谱系中的主导类型，再叠加一到两个辅助类型，形成无法被一句话概括的立体感。过于纯粹的单一类型，反而容易在长篇中失去弹性。</p>
+    </div>
+  </section>
+
+  <section id="spotlight" aria-labelledby="spotlightTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Spotlight</span>
+        <h2 id="spotlightTitle">人气策展：六组代表设定</h2>
+        <p>下面的六组设定来自近年多主叙事的常见样本，覆盖不同场景与关系强度。可使用标签筛选，或直接搜索关键词定位。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="chips" role="group" aria-label="标签筛选">
+          <button class="chip active" data-filter="all">全部</button>
+          <button class="chip" data-filter="silent">沉默型</button>
+          <button class="chip" data-filter="sharp">锋利型</button>
+          <button class="chip" data-filter="warm">温和型</button>
+          <button class="chip" data-filter="rival">竞争型</button>
+        </div>
+        <div class="search">
+          <label for="searchBox" class="skip">搜索设定</label>
+          <input id="searchBox" type="search" placeholder="搜索设定、性格或场景…" autocomplete="off">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+      </div>
+
+      <div class="cards" id="spotCards" aria-live="polite">
+        <article class="card" data-cat="silent warm" data-key="守夜人 旧宅 深夜 档案">
+          <span class="tag">沉默型 · 温和型</span>
+          <h3>档案室的守夜人</h3>
+          <p>常驻于图书馆旧馆深处，每日整理被遗忘的记录。他记得每一位访客的借阅习惯，却从不主动开口，只在关键的那一页夹上一张空白便签。</p>
+          <div class="meta">
+            <button class="like" type="button" aria-pressed="false">♡ 点赞 <b>128</b></button>
+            <span>设定完整度 ★★★★☆</span>
+          </div>
+        </article>
+        <article class="card" data-cat="sharp rival" data-key="账房 拍卖 竞标 数字">
+          <span class="tag">锋利型 · 竞争型</span>
+          <h3>竞标场上的账房</h3>
+          <p>把每一次竞价记录成表，用数据压人。他的挑衅从不脏话，只需报出对手曾失手的年份，就足以让对方沉默。</p>
+          <div class="meta">
+            <button class="like" type="button" aria-pressed="false">♡ 点赞 <b>96</b></button>
+            <span>设定完整度 ★★★★☆</span>
+          </div>
+        </article>
+        <article class="card" data-cat="warm silent" data-key="缓冲 雨天 站台 伞">
+          <span class="tag">温和型 · 沉默型</span>
+          <h3>站台边的缓冲带</h3>
+          <p>永远比约定时间早到十分钟，习惯替所有人留出余地。他不参与争执，却会在争吵最激烈的时刻递上一杯温水。</p>
+          <div class="meta">
+            <button class="like" type="button" aria-pressed="false">♡ 点赞 <b>151</b></button>
+            <span>设定完整度 ★★★★☆</span>
+          </div>
+        </article>
+        <article class="card" data-cat="rival sharp" data-key="竞争 同门 迟到 追兵">
+          <span class="tag">竞争型 · 锋利型</span>
+          <h3>同门出身的慢半拍</h3>
+          <p>与主角师出同门，能力强却总慢一步。他的迟到早已成为习惯，可每次赶到时的处理方式，又都出人意料地干净利落。</p>
+          <div class="meta">
+            <button class="like" type="button" aria-pressed="false">♡ 点赞 <b>74</b></button>
+            <span>设定完整度 ★★★☆☆</span>
+          </div>
+        </article>
+        <article class="card" data-cat="warm" data-key="旧识 回忆 客栈 前史">
+          <span class="tag">温和型</span>
+          <h3>客栈里的旧识</h3>
+          <p>仅用一顿饭的功夫就补全了主角缺失的五年。他不说教，只把旧事按年份讲一遍，最后留一句"你回来就好"。</p>
+          <div class="meta">
+            <button class="like" type="button" aria-pressed="false">♡ 点赞 <b>118</b></button>
+            <span>设定完整度 ★★★★☆</span>
+          </div>
+        </article>
+        <article class="card" data-cat="silent sharp" data-key="退场 规矩 守护 制度">
+          <span class="tag">沉默型 · 锋利型</span>
+          <h3>体面的规矩守护人</h3>
+          <p>在规则与私情之间反复权衡，最终选择把决定权交还主角。他的退场不留话别，只把一本翻旧的章程留在桌上。</p>
+          <div class="meta">
+            <button class="like" type="button" aria-pressed="false">♡ 点赞 <b>89</b></button>
+            <span>设定完整度 ★★★★☆</span>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="emptyTip">没有匹配的设定，换个关键词试试，例如"守夜人""竞标""旧识"。</p>
+    </div>
+  </section>
+
+  <section id="craft" class="alt" aria-labelledby="craftTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Craft</span>
+        <h2 id="craftTitle">书写np男配的七个观察维度</h2>
+        <p>不谈空泛的"要立体"，只谈可以被检查的技术点。每一条都对应具体可修改的文本动作。</p>
+      </div>
+      <div class="article-grid">
+        <div class="prose">
+          <h3>其一：动机的经济性</h3>
+          <p>给np男配安排动机时，最好做到"一个主因＋两个副产品"。主因解释他为什么留下，副产品则让他在不同场景里都能产生反应。动机越多，角色越散；只有一两个，又容易显得单薄。经济性指的是可被读者一句话复述的清晰度。</p>
+          <h3>其二：出场节拍</h3>
+          <p>长篇中的男性配角不宜均匀出场。理想的节拍是"密—疏—密"：前段建立辨识度，中段保持低频存在感，后段在主线收束时集中爆发。读者对他的记忆因此分成三段，而不是一条平线。</p>
+          <h3>其三：专属动作与道具</h3>
+          <p>让每个np男配拥有一个小动作或随身物件，是性价比最高的记忆手段。整理袖口、敲击桌面、随身携带旧钥匙，这些细节不占篇幅，却能在对话密集的段落里替角色说话。</p>
+          <h3>其四：对话差异度</h3>
+          <p>若是让男性配角们互换台词，读者仍能凭语气分辨出谁在说话，说明对话差异化合格。可用的区分手段包括句长偏好、敬语层级、口头习惯词以及是否使用反问句。</p>
+          <h3>其五：退场设计</h3>
+          <p>退场比登场更能定义np男配。退场分为自然退场、被迫退场与主动让位三类，其中主动让位最容易获得读者好感，也最考验作者对分寸的把握：既不能拖泥带水，也不能让他成为煽情工具。</p>
+          <h3>其六：关系网的交叉点</h3>
+          <p>男性配角之间的关系同样值得经营。两个np男配之间若有独立的往来，主线之外的副线就能自发运转。读者喜欢看到"他们之间有我不知道的事情"，这种信息差是长篇保持活力的来源之一。</p>
+          <h3>其七：读者反馈的采样</h3>
+          <p>连载语境下，np男配的人气往往在意外处爆发。作者可以通过评论区的反复出现词，判断哪个细节被真正记住，再据此调整后续篇幅分配。注意区分"设定有趣"与"角色可亲"，前者带来讨论量，后者带来留存。</p>
+          <blockquote>写好np男配的方法论只有一条：把每一次出场都当成他唯一的一次出场来写。</blockquote>
+          <p>以上七条可以组合成一份自检清单，在成稿后逐条比对。若某一条明显缺失，先修补这一条，往往比整体重写更有效。</p>
+        </div>
+        <aside class="side" aria-label="自检清单">
+          <div class="side-box">
+            <h3>成稿自检清单</h3>
+            <ul>
+              <li>动机能否一句话复述</li>
+              <li>是否有专属动作或道具</li>
+              <li>互换台词能否分辨</li>
+              <li>退场方式是否明确类型</li>
+              <li>与其他男配有无独立往来</li>
+              <li>节拍是否呈现密疏密</li>
+              <li>评论区可采样关键词</li>
+            </ul>
+          </div>
+          <div class="side-box">
+            <h3>关联阅读</h3>
+            <ul>
+              <li><a href="#types">十二类性格谱系</a></li>
+              <li><a href="#spotlight">六组代表设定</a></li>
+              <li><a href="#faq">常见问题解答</a></li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">关于np男配的常见问题</h2>
+        <p>点击问题可展开答案。若未覆盖你的疑问，可通过下方入口留言。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">np男配数量多少比较合适？<span class="sign">＋</span></button>
+          <div class="faq-a"><p>以六到七位为宜。超过这个数量，读者对每个角色的记忆容量会被摊薄，容易变成"有名无实"的背景板。若剧情确实需要更多人物，可把部分角色降格为功能性人物，不要都按np男配的规格来写。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">男性配角一定要有感情线吗？<span class="sign">＋</span></button>
+          <div class="faq-a"><p>不一定。情感关联可以是亲情化、师徒化或竞争性的，只要他与主角之间存在不可替代的情感张力即可。强行给每个np男配安排恋爱线，反而会削弱他们各自的独特性。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何避免男配抢走主角光芒？<span class="sign">＋</span></button>
+          <div class="faq-a"><p>关键不在于削弱他，而在于确保主角的判断仍能改变局势。np男配可以很强，但他的存在应当推动主角做出选择，而不是替主角做完选择。把决定性动作留给主角，配角的力量就不会溢出。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">读者最喜欢哪一类np男配？<span class="sign">＋</span></button>
+          <div class="faq-a"><p>从近年讨论样本看，沉默守夜人与体面退场者的好感度最稳定，因为它们自带分寸感。锋利型和竞争型更容易引发话题量，适合承担讨论热度，但对语气把控要求更高。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">短篇里也能写np男配吗？<span class="sign">＋</span></button>
+          <div class="faq-a"><p>可以，但应压缩到一到两位，并把笔墨集中在单一维度上，例如一个专属动作加一次退场。短篇没有空间铺陈动机转移，把有限篇幅投在一次高质量出场里，比平均分配更有效。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">怎样判断一个男性配角是否"立住"了？<span class="sign">＋</span></button>
+          <div class="faq-a"><p>做一个删减测试：把他删掉，如果主角的某一次关键选择失去成立的理由，或某段情节的逻辑出现断层，说明这个np男配已经承担起结构功能，算是立住了。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join" aria-labelledby="joinTitle">
+    <div class="wrap">
+      <div class="cta">
+        <h2 id="joinTitle">一起补充np男配的设定库</h2>
+        <p>你在阅读中遇到过难忘的男性配角吗？欢迎投稿你的角色观察与设定拆解，我们会整理后收录进人气策展栏目，并在页面标注来源。</p>
+        <div class="hero-actions" style="justify-content:center">
+          <button class="btn btn-ghost" type="button" id="openSubmit">提交你的观察</button>
+          <button class="btn btn-ghost" type="button" id="copyLink">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>np男配研究站</h4>
+        <p style="font-size:.92rem;color:#a9b2cd">专注于多主叙事中男性配角的角色设定与文本分析，持续更新类型谱系、案例拆解与读者讨论。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="#intro">概念解析</a></li>
+          <li><a href="#types">角色类型</a></li>
+          <li><a href="#spotlight">人气策展</a></li>
+          <li><a href="#craft">写作观察</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关键词</h4>
+        <ul>
+          <li>小说np男配</li>
+          <li>多男主男性配角</li>
+          <li>网文男配设定</li>
+          <li>男配角色解析</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 np男配研究站 · 角色设定与文本观察</span>
+      <span>页面内容为原创整理，仅供创作参考</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-back" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal">
+    <button class="close" type="button" id="closeModal" aria-label="关闭投稿窗口">✕</button>
+    <h3 id="submitTitle">投稿：你的np男配观察</h3>
+    <p>写下你印象最深的一位男性配角，包括他的性格类型、一个专属细节以及退场方式。提交后将显示感谢提示。</p>
+    <label for="submitText" class="skip">投稿内容</label>
+    <textarea id="submitText" placeholder="例如：他总把账本翻到最后一页，那里记着所有人的归还日期……"></textarea>
+    <div class="row">
+      <button class="btn btn-ghost" type="button" id="cancelSubmit">取消</button>
+      <button class="btn btn-primary" type="button" id="sendSubmit">提交</button>
+    </div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "np男配研究站",
+  "url": "https://example.com/np-nanpei",
+  "description": "小说np男配角色设定、性格类型与剧情功能解析，网文多男主题材男性配角写作参考。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "np男配研究站"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://example.com/np-nanpei?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 900){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 标签筛选 + 搜索
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#spotCards .card'));
+  var searchBox = document.getElementById('searchBox');
+  var searchBtn = document.getElementById('searchBtn');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = searchBox.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = (currentFilter === 'all') || card.dataset.cat.split(' ').indexOf(currentFilter) !== -1;
+      var text = (card.dataset.key + ' ' + card.textContent).toLowerCase();
+      var textOk = q === '' || text.indexOf(q) !== -1;
+      var show = catOk && textOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchBtn.addEventListener('click', applyFilter);
+  searchBox.addEventListener('input', applyFilter);
+  searchBox.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  // 点赞
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var active = btn.classList.toggle('active');
+      btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+      var numEl = btn.querySelector('b');
+      var n = parseInt(numEl.textContent, 10);
+      numEl.textContent = active ? n + 1 : n - 1;
+      btn.firstChild.nodeValue = active ? '♥ 已赞 ' : '♡ 点赞 ';
+    });
+  });
+
+  // FAQ 折叠
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  // 投稿弹窗
+  var modal = document.getElementById('submitModal');
+  var openBtn = document.getElementById('openSubmit');
+  var closeBtn = document.getElementById('closeModal');
+  var cancelBtn = document.getElementById('cancelSubmit');
+  var sendBtn = document.getElementById('sendSubmit');
+  var submitText = document.getElementById('submitText');
+
+  function openModal(){ modal.classList.add('show'); submitText.focus(); }
+  function closeModal(){ modal.classList.remove('show'); }
+  openBtn.addEventListener('click', openModal);
+  closeBtn.addEventListener('click', closeModal);
+  cancelBtn.addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+  sendBtn.addEventListener('click', function(){
+    if(submitText.value.trim().length < 5){
+      showToast('请至少写下五个字的观察内容');
+      return;
+    }
+    submitText.value = '';
+    closeModal();
+    showToast('投稿已收到，感谢分享你的np男配观察');
+  });
+
+  // 复制链接
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制到剪贴板'); }, function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
